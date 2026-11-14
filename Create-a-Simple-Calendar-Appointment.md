@@ -6,7 +6,7 @@ To create a simple calendar entry in Daylite, follow these steps.
 
 1. At the top left of the main Daylite window, click the **+New** button and choose **New Appointment** . The **New Appointment** dialog appears.
 
-<img width="400" alt="New Appointment dialog" src="https://github.com/LBenettonTCLoc/DayliteTCLoc/blob/main/images/New_Appointment_dialog.png" width="400" />
+<img width="400" alt="New Appointment dialog" src="https://github.com/LBenettonTCLoc/DayliteTCLoc/blob/main/images/New_Appointment_dialog.png" />
 
 2. Check the Schedule field about halfway down the dialog. If it shows a conflict, determine whether to schedule the appointment at this time or another time before proceeding to the next step. If it shows no conflict, proceed to the next step.
 
