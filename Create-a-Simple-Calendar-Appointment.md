@@ -18,5 +18,4 @@ Appointment Name | Provide a name for the appointment
 Starts | Enter the date and start time
 Duration | Enter the expected duration of the appointment. The **Ends** field completes itself based on what you enter in this field.
 
-You have created a basic Daylite calendar appointment.
-* You can add details to appointments by double-clicking them and changing them in the dialog that appears.
+You have created a basic Daylite calendar appointment. You can add details to appointments by double-clicking them in the calendar and changing them in the dialog that appears.
