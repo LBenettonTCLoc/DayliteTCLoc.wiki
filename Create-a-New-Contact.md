@@ -14,12 +14,13 @@ To quickly create a person contact in Daylite for a new company, follow these st
 
 <img width="400" alt="New Person dialog" src="https://github.com/LBenettonTCLoc/DayliteTCLoc/blob/main/images/New_Person_dialog.png" />
 
-2. Complete these fields
+2. Complete these fields.
+
 Field | Instructions
 -- | --
 First | Type the person's first name
 Last | Type the person's last name
-+ Add Company |  Click this button and type the company name in the search field at the top of the dialog that appears. If the company does not appear, type the full name and double-click **+New Company**.
+Add Company |  Click this button and type the company name in the search field at the top of the dialog that appears. If the company does not appear, type the full name and double-click **+New Company**.
 
 You have created two basic Daylite contacts: a person and a company. You can add details to both records by going to the **People** or **Companies** links in the navigation pane on the left side of the window, then double-clicking the record you want to modify.
 
