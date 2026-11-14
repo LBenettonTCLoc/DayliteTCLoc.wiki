@@ -1,6 +1,6 @@
 Everyone on your team can keep track of meetings, phone calls and other time-specific work obligations in Daylite's calendar. In order to do so, you need to enter those obligations in the calendar. Some of them may come from external calendars, but you can also enter appointments directly within Daylite.
 
-The Daylite calendar offers many options when you create an appointment. You may find that you don't need every single one. This task description covers only the steps you must follow to create a calendar appointment. You can learn about other options when you need to use them. For more information on these options, refer to [How to Create an Appointment](https://docs.daylite.app/help/mac-fundamentals/calendars/filling-in-a-new-calendar-appointment)
+The Daylite calendar offers many options when you create an appointment. You may find that you don't need every single one. This task description covers only the steps you must follow to create a calendar appointment. You can learn about other options when you need to use them. For more information on these options, refer to [How to Create an Appointment](https://docs.daylite.app/help/mac-fundamentals/calendars/filling-in-a-new-calendar-appointment).
 
 To create a simple calendar entry in Daylite, follow these steps.
 
