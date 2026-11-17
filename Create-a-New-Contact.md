@@ -22,6 +22,10 @@ First | Type the person's first name
 Last | Type the person's last name
 Add Company |  Click this button and type the company name in the search field at the top of the dialog that appears. If the company does not appear, type the full name and double-click **+New Company**.
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If you want to add more information now to either the person or the company, go right ahead.
+
+3. Click **Save**.
+
 You have created two basic Daylite contacts: a person and a company. You can add details to both records by going to the **People** or **Companies** links in the navigation pane on the left side of the window, then double-clicking the record you want to modify.
 
 
