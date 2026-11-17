@@ -10,12 +10,16 @@ To create a simple calendar entry in Daylite, follow these steps.
 
 2. Check the Schedule field about halfway down the dialog. If it shows a conflict, determine whether to schedule the appointment at this time or another time before proceeding to the next step. If it shows no conflict, proceed to the next step.
 
-3. Complete the following required fields in the Appointment tab, then click the **Save** button at the bottom of the dialog. (Fields not listed below are optional.)
+3. Complete the following required fields in the Appointment tab. (Fields not listed below are optional.)
 
 Field | Instructions
 -- | --
 Appointment Name | Provide a name for the appointment
 Starts | Enter the date and start time
 Duration | Enter the expected duration of the appointment. The **Ends** field completes itself based on what you enter in this field.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If you want to add more information now to either the person or the company, go right ahead.
+
+4. Click **Save**.
 
 You have created a basic Daylite calendar appointment. You can add details to appointments by double-clicking them in the calendar and changing them in the dialog that appears.
