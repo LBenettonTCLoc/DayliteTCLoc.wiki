@@ -8,6 +8,10 @@ To create a task in Daylite, follow these steps.
 
 <img width="400" alt="New Task dialog" src="https://github.com/LBenettonTCLoc/DayliteTCLoc/blob/main/images/New_Task_dialog.png" />
 
-2. Type a name for the task in the **Title** field, then click the **Save** button at the bottom of the dialog. (Other fields in this dialog box are optional.)
+2. Type a name for the task in the **Title** field.
+
+      If you want to add more information now, go right ahead.
+
+3. Click the **Save** button at the bottom of the dialog. (Other fields in this dialog box are optional.)
 
 You have created a basic Daylite task. You can add details to tasks by clicking them in the task list and changing them in the dialog that appears to the right.
