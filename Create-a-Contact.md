@@ -26,6 +26,6 @@ Add Company |  Click this button and type the company name in the search field a
 
 3. Click **Save**.
 
-You have created two basic Daylite contacts: a person and a company. You can add details to both records by going to the **People** or **Companies** links in the navigation pane on the left side of the window, then double-clicking the record you want to modify.
+You have created two basic Daylite contacts: a person and a company. You can add details to both records by clicking  the **People** or **Companies** links in the navigation pane on the left side of the window, then double-clicking the record you want to modify.
 
 
