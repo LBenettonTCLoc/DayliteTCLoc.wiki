@@ -4,7 +4,7 @@ Daylite enables creation of two different types of contacts:
 * Companies
 * People
 
-This structure exists because, since you may need to deal with several people at a given company, Daylite stores company information in an object that is separate from the people who work there. You can then link each new person contact at a given company to the company contact. This architecture helps you avoid having to reenter company contact information for each person you create in Daylite.
+Daylite stores company information in an object that is separate from the people who work there. This structure exists because you may need to deal with several people at a given company, so you can link each new person contact object at a given company to the single company contact object. This architecture helps you avoid having to reenter company contact information for each person you create in Daylite.
 
 Daylite offers many options when you create a contact. You may find that you don't need every single one. This task description covers only the steps you must follow to create a contact. You can learn about other options when you need to use them. For more information on these options, refer to [Fields on a Person Record](https://docs.daylite.app/help/mac-fundamentals/contact-management/people#fields-on-a-person-record).
 
