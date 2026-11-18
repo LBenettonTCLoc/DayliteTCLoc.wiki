@@ -15,6 +15,8 @@ Objective | Usage
 Opportunity | Used _before_ a sale occurs or business deal is finalized.
 Project | Used _after_ an opportunity is finalized or a decision is taken to embark on an internal project (e.g., office renovation).
 
+There may be times when you close an opportunity and doing so leads to one or more projects. You can copy information from a successfully closed opportunity, as well as its links to other objects, to any project that results from that opportunity. For more information, refer to [New Project From Opportunity](https://docs.daylite.app/help/mac-fundamentals/projects/creating-and-configuring-projects#new-project-from-opportunity)
+
 ## Contacts
 
 You may be used to creating contact records in other productivity software where you include all company contact information in each record.
