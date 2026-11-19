@@ -45,4 +45,4 @@ The dialog box disappears and the appointment appears in your calendar.
 
 * The date format is determined by your Mac's System Settings under **General** -> **Language & Region**. For more information, refer to your Mac's documentation.
 * The time format is determined by your Mac's System Settings under **General** -> **Date & Time**. For more information, refer to your Mac's documentation.
-* The Daylite calendar offers many options when you create an appointment. This task description covers only the steps you must follow to create a calendar appointment. For more information on these options, refer to [How to Create an Appointment](https://docs.daylite.app/help/mac-fundamentals/calendars/filling-in-a-new-calendar-appointment).
+* The Daylite calendar lets you enter more information when you create an appointment. This task description covers only the information you must enter to create a calendar appointment. For more information on appointment information, refer to [How to Create an Appointment](https://docs.daylite.app/help/mac-fundamentals/calendars/filling-in-a-new-calendar-appointment).
