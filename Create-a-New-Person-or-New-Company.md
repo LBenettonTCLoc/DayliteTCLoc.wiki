@@ -1,5 +1,4 @@
 ## Summary
-You can create contacts that you can link to any other object in Daylite.
 
 Daylite lets you create two different types of contact records:
 * People records
