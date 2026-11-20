@@ -41,6 +41,14 @@ You recently met James Smith who works for Acme Corporation and want to add Jim'
 
 James Smith and Acme Corporation now both appear in your Daylite People and Companies lists respectively. 
 
+<img width="600" alt="People view showing Jim Smith" src="https://github.com/LBenettonTCLoc/DayliteTCLoc/blob/main/images/People_view.png" />
+
+> People view showing Jim Smith
+
+<img width="600" alt="Companies view showing Acme Corporation" src="https://github.com/LBenettonTCLoc/DayliteTCLoc/blob/main/images/Companies_view.png" />
+
+> Companies view showing Acme Corporation
+
 ## Related Topics
 * Daylite stores company information in an object that is separate from the people who work there. This structure exists because you may need to deal with several people at a given company, so you can link each new person contact object at a given company to the single company contact object. This architecture helps you avoid having to reenter company contact information for each person you create in Daylite.
 * Daylite lets you enter more information when you create a contact. This task description covers only the information you must enter to create a contact. For more information on contact information, refer to [Fields on a Person Record](https://docs.daylite.app/help/mac-fundamentals/contact-management/people#fields-on-a-person-record).
