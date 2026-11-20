@@ -32,7 +32,7 @@ You are attending a one-hour webinar and you want it to appear in your calendar.
 4. Click the **Duration** field and enter the duration. The dialog box now contains the information that pertains to the webinar.
 <img width="400" alt="New Appointment dialog box" src="https://github.com/LBenettonTCLoc/DayliteTCLoc/blob/main/images/New_Appointment_example.png" />
 
-> The New Appointment dialog box in Daylite.
+> The New Appointment dialog box
 5. Click the **Save** button.
 
 The dialog box disappears and the appointment appears in your calendar.
