@@ -30,15 +30,15 @@ Your company has won a contract to build five widgets for Acme Corporation. You 
 2. In the **Project Name** field, enter _Acme 5 Widgets_.
 <img width="400" alt="New Project dialog" src="https://github.com/LBenettonTCLoc/DayliteTCLoc/blob/main/images/New_Project_example.png" />
 
->Completed New Project dialog box
+>Completed **New Project** dialog box
 
 3. Click **Save**.
 
-The project appears in Daylite's project view.
+The project appears in Daylite's **All Projects** view.
 
 <img width="700" alt="New Project dialog" src="https://github.com/LBenettonTCLoc/DayliteTCLoc/blob/main/images/Project_view.png" />
 
->Project view, under **All Projects**
+>Project view under **All Projects**
 
 You can now start adding other Daylite objects to this project.
 ## Related Topics
