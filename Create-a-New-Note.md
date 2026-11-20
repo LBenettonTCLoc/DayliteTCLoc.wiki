@@ -38,6 +38,6 @@ Your notes appear in the **All Notes** section, under **Notes & Email**
 <img width="700" alt="Notes view in Daylite" src="https://github.com/LBenettonTCLoc/DayliteTCLoc/blob/main/images/All_Notes_example.png" />
 
 > A new note appears in the **All Notes** section of Daylite
-## Related topics
+## Related Topics
 
 Daylite offers options when you create a note that you don't need to use. This task description covers only the steps you must follow to create a note. For more information on these options, refer to [What Do Notes Look Like?](https://docs.daylite.app/help/mac-fundamentals/tools-and-utilities/using-notes#what-do-notes-look-like).
