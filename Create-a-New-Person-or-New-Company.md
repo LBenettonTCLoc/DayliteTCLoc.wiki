@@ -32,7 +32,7 @@ You recently met James Smith who works for Acme Corporation and want to add Jim'
 1. Create a new person.
 2. Click **First** and enter the name _James_.
 3. Click **Last** and enter the name _Smith_.
-4. Click **+ Add Company** and enter the name _Acme Corporation_. If the dialog box states _No Results_, double-click the *+ New Company** link. Daylite adds the company name to the person record.
+4. Click **+ Add Company** and enter the name _Acme Corporation_. If the dialog box states _No Results_, double-click the **+ New Company** link. Daylite adds the company name to the person record.
 
 <img width="400" alt="New Person and New Company dialog box" src="https://github.com/LBenettonTCLoc/DayliteTCLoc/blob/main/images/New_person_company_example.png" />
 
@@ -41,15 +41,16 @@ You recently met James Smith who works for Acme Corporation and want to add Jim'
 
 James Smith and Acme Corporation now both appear in your Daylite **People** and **Companies** lists respectively. 
 
-<img width="600" alt="People view showing Jim Smith" src="https://github.com/LBenettonTCLoc/DayliteTCLoc/blob/main/images/People_view.png" />
+<img width="700" alt="People view showing Jim Smith" src="https://github.com/LBenettonTCLoc/DayliteTCLoc/blob/main/images/People_view.png" />
 
 > **People** view showing Jim Smith
 
-<img width="600" alt="Companies view showing Acme Corporation" src="https://github.com/LBenettonTCLoc/DayliteTCLoc/blob/main/images/Companies_view.png" />
+<img width="700" alt="Companies view showing Acme Corporation" src="https://github.com/LBenettonTCLoc/DayliteTCLoc/blob/main/images/Companies_view.png" />
 
 > **Companies** view showing Acme Corporation
 
 ## Related Topics
 * Daylite stores company information in an object that is separate from the people who work there. This structure exists because you may need to deal with several people at a given company, so you can link each new person contact object at a given company to the single company contact object. This architecture helps you avoid having to reenter company contact information for each person you create in Daylite.
-* Daylite lets you enter more information when you create a contact. This task description covers only the information you must enter to create a contact. For more information on contact information, refer to [Fields on a Person Record](https://docs.daylite.app/help/mac-fundamentals/contact-management/people#fields-on-a-person-record).
+* Daylite lets you enter more information when you create a person record. This task description covers only the information you must enter to create a person record. For more information on person records, refer to [Fields on a Person Record](https://docs.daylite.app/help/mac-fundamentals/contact-management/people#fields-on-a-person-record).
+* Daylite lets you enter more information when you create a company record. This task description covers only the information you must enter to create a company record. For more information on company records, refer to [Fields on a Company Record](https://docs.daylite.app/help/mac-fundamentals/contact-management/companies#fields-on-a-company-record)
 
