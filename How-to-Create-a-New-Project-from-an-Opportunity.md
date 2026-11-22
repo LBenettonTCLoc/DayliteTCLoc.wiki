@@ -4,7 +4,7 @@ You can create a new project based on an opportunity within Daylite. When you do
 
 ## Prerequisite
 
-Create an opportunity that you want to convert into a project.
+Create an opportunity that you want to convert into a new project.
 
 ## Steps
 
