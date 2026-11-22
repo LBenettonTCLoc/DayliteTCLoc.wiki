@@ -1,6 +1,6 @@
 ## Summary
 
-If you create a task and realize it will take more than one step to finish, you can use it to create a project. That project enables you to track multiple steps instead of trying to do so within a single task, and when you convert it, the project inherits the information you had entered in the task.
+If you create a task and realize it will take more than one step to finish, you can use it to create a project. That project enables you to track multiple steps (calendar appointments, tasks) instead of trying to do so within a single task. Also, when you convert it, the project inherits the information entered in the task.
 
 ## Prerequisites
 
