@@ -42,5 +42,6 @@ The project appears in Daylite's **All Projects** view.
 
 You can now start adding other Daylite objects to this project.
 ## Related Topics
-
-This task description covers only the steps you must follow to create a Daylite project. For more information on other options you can add to a project, refer to [Project Fields and Options](https://docs.daylite.app/help/mac-fundamentals/projects/creating-and-configuring-projects#project-fields-and-options).
+* This task description covers only the steps you must follow to create a Daylite project. For more information on other options you can add to a project, refer to [Project Fields and Options](https://docs.daylite.app/help/mac-fundamentals/projects/creating-and-configuring-projects#project-fields-and-options).
+* You can create a new project from an existing task. For more information, refer to [How to Convert a Task into a Project](https://github.com/LBenettonTCLoc/DayliteTCLoc/wiki/How-to-Convert-a-Task-into-a-Project)
+* You can create a new project from an existing opportunity. For more information, refer to [How to Create a Project from an Opportunity](https://github.com/LBenettonTCLoc/DayliteTCLoc/wiki/How-to-Create-a-Project-from-an-Opportunity)
