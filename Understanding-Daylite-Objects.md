@@ -28,7 +28,7 @@ Users | People who use your organization’s Daylite system | Users differ from 
 
 ## Things
 
-Things in Daylite are components of objectives that are not contacts (people, companies or users)
+Things in Daylite are components of objectives that are not contacts (people, companies or users).
 
 Thing type | Definition | More details | Creating a thing
 -- | -- | -- | --
