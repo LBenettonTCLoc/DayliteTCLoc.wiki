@@ -4,10 +4,6 @@ You can create notes that you can link to any other object in Daylite so that yo
 
 Note: many Daylite objects (e.g., contacts, calendar appointments) already feature **details** fields, so you may want to create notes related to an object in the object record's **details** field instead of creating a separate note.
 
-## Prerequisites
-
-None
-
 ## Steps
 
 To create a new note in Daylite, follow these steps.
