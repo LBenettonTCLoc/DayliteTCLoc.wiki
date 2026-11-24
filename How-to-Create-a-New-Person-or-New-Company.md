@@ -6,9 +6,6 @@ Daylite lets you create two different types of contact records:
 
 Note: Company records are usually created when you create a record for a person who works at a company you have not yet entered in Daylite. This task shows how to create a company in this context. You can also create a new company using step 1 below, substituting **New Company** for **New Person**.
 
-## Prerequisites
-None
-
 ## Steps
 To quickly create a person record in Daylite for a new company, follow these steps.
 
