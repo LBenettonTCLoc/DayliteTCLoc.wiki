@@ -2,10 +2,6 @@
 
 Create a task when you need to get something done but not at a specific time or date. Note: It is common to set dates when tasks must be done, but not times, since "task" actions can be done between fixed (calendar) appointments.
 
-## Prerequisites
-
-None
-
 ## Steps
 
 To create a task in Daylite, follow these steps.
