@@ -1,9 +1,6 @@
 ## Summary
 Daylite's calendar enables everyone on your team to keep track of meetings, phone calls and other time-specific work obligations. In order to do so, you need to enter those obligations in the calendar. Some appointments may come from external calendars, but you can also create them directly within Daylite.
 
-## Prerequisites
-None
-
 ## Steps
 To create a simple calendar entry in Daylite, follow these steps.
 
