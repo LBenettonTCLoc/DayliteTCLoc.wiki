@@ -4,10 +4,6 @@ You can create a Daylite project to organize all the objects that are part of a 
 
 Those steps and information also appear in other views where they belong. For example, meetings you schedule in your project calendar also appear in **My Calendar** and contacts involved with the project also appear in **People** and **Companies**.
 
-## Prerequisites
-
-None
-
 ## Steps
 
 To create a project in Daylite, follow these steps.
